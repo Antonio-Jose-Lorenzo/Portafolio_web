@@ -56,6 +56,17 @@ function isUsableLink(value) {
     return typeof value === 'string' && /^https?:\/\//i.test(value.trim());
 }
 
+function getProjectImageSrc(image) {
+    if (typeof image !== 'string' || !image.trim()) {
+        return '';
+    }
+
+    const imagePath = image.trim();
+    return isUsableLink(imagePath)
+        ? imagePath
+        : `/assets/images/projects/${imagePath}.png`;
+}
+
 let selectedProjectFilter = '*';
 
 function getProjects() {
@@ -95,7 +106,7 @@ function showProjects(projects) {
     container.innerHTML = validProjects.map(project => `
         <div class="grid-item ${escapeHTML(project.category)}">
           <article class="box tilt">
-            ${project.image ? `<img draggable="false" src="/assets/images/projects/${escapeHTML(project.image)}.png" alt="" loading="lazy" />` : ''}
+            ${getProjectImageSrc(project.image) ? `<img draggable="false" src="${escapeHTML(getProjectImageSrc(project.image))}" alt="" loading="lazy" />` : ''}
             <div class="content">
               <div class="tag"><h3>${escapeHTML(project[`name_${language}`] || project.name)}</h3></div>
               <div class="desc">
