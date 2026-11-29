@@ -88,10 +88,6 @@ const translations = {
         "skills-networking": "Networking & operations",
         "skills-cloud-learning": "Cloud & DevOps labs",
         "edu-itsc-date": "2021 – 2026",
-        "call-dates": "2019 – 2021",
-        "call-role": "IT Specialist / Junior DBA",
-        "call-description": "Administered databases and backups, documented incidents, and automated tasks with shell scripts.",
-        "call-detail": "Implemented security measures and worked with ISO 27001 processes."
     },
 // Español. Usa las mismas claves del bloque en.
     "es": {
@@ -180,10 +176,6 @@ const translations = {
         "skills-virtualization": "Virtualización y contenedores",
         "skills-networking": "Redes y operación",
         "skills-cloud-learning": "Laboratorios de nube y DevOps",
-        "edu-itsc-date": "2021 – 2026",
-        "call-dates": "2019 – 2021",
-        "call-role": "Especialista TI / DBA junior",
-        "call-description": "Administré bases de datos y respaldos, documenté incidencias y automatizé tareas con scripts de shell.",
-        "call-detail": "Implementé medidas de seguridad y trabajé con procesos ISO 27001."
+        "edu-itsc-date": "2021 – 2026"
     }
 };
