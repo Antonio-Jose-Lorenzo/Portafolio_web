@@ -1,113 +1,51 @@
-<!DOCTYPE html>
-<html lang="en" data-title-key="title-404">
+<!doctype html>
+<html lang="en" data-title="meta-404-title">
+<!-- Metadatos para navegador y vistas previas. Las claves data-title y data-description se traducen en language.js. -->
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/assets/css/404.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
-    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-    <title>Page not found | Antonio Jose Lorenzo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The requested page could not be found." data-description="meta-404-description">
+  <meta property="og:title" content="Page not found | Antonio Jose Lorenzo">
+  <meta property="og:description" content="The requested page could not be found.">
+  <meta name="theme-color" content="#16171a">
+<!-- Estas rutas empiezan en / para que los recursos funcionen incluso desde una URL inexistente con varias carpetas. -->
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/language.js" defer></script>
+  <script src="/assets/js/script.js" defer></script>
+  <title>Page not found | Antonio Jose Lorenzo</title>
 </head>
 <body>
-
-<!-- navbar starts -->
-<header>
-        <a href="/" class="logo"><i class="fab fa-dev"></i> Antonio jose Lorenzo</a>
-
-        <nav class="navbar" id="site-navigation" aria-label="Main navigation">
-            <ul>
-            <li><a href="/#home" data-i18n="nav-home">Home</a></li>
-            <li><a href="/#about" data-i18n="nav-about">About</a></li>
-            <li><a href="/#skills" data-i18n="nav-skills">Skills</a></li>
-            <li><a href="/#certifications" data-i18n="nav-certifications">Certifications</a></li>
-            <li><a href="/#education" data-i18n="nav-education">Education</a></li>
-            <li><a href="/#work" data-i18n="nav-work">Work</a></li>
-            <li><a href="/#experience" data-i18n="nav-experience">Experience</a></li>
-            <li><a href="/#contact" data-i18n="nav-contact">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="header-actions">
-          <button id="menu" class="fas fa-bars" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation"></button>
-          <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish"><span>ES</span></button>
-        </div>
-</header>
-<!-- navbar ends -->
-
-<!-- 404 section start -->
-<section class="page_404">
-        <div class="container">
-          <div class="wrapper">
-            <h1 class="text-center ">404</h1>
-          </div>
-          
-          <div class="msg">
-          <h2 data-i18n="not-found-heading">Looks like you’re lost</h2>
-          <p data-i18n="not-found-description">The page you’re looking for isn’t available.</p>
-           
-          <div class="backbtn">
-            <a href="/" class="btn">
-                <i class="fas fa-arrow-left"></i>
-                <span data-i18n="not-found-home">Back to Home</span>
-          </a>
-          </div>
-
-          </div>
-        </div>
-</section>
-<!-- 404 section end -->
-
-<!-- footer section starts -->
-<section class="footer">
-
-  <div class="box-container">
-
-      <div class="box">
-          <h3>Antonio Jose Lorenzo Portfolio</h3>
-          <p data-i18n="footer-description">Thank you for visiting my personal portfolio website. Connect with me over socials. Keep Rising 🚀</p>
-      </div>
-
-      <div class="box">
-          <h3 data-i18n="footer-quick-links">Quick links</h3>
-          <a href="/#home"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-home">Home</span></a>
-          <a href="/#about"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-about">About</span></a>
-          <a href="/#skills"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-skills">Skills</span></a>
-          <a href="/#certifications"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-certifications">Certifications</span></a>
-          <a href="/#education"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-education">Education</span></a>
-          <a href="/#work"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-work">Work</span></a>
-          <a href="/#experience"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-experience">Experience</span></a>
-      </div>
-
-      <div class="box">
-          <h3 data-i18n="footer-contact">Contact info</h3>
-          <p> <i class="fas fa-phone"></i>+1 (809) 407-3176</p>
-          <p> <i class="fas fa-envelope"></i>Antoniojoselorenzo_@hotmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i> <span data-i18n="about-location-value">Santo Domingo, Dominican Republic</span></p>
-          <div class="share">
-
-              <a href="https://www.linkedin.com/in/antoniojoselorenzo/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"></a>
-              <a href="https://github.com/Antonio-Jose-Lorenzo" class="fab fa-github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"></a>
-              <a href="mailto:Antoniojoselorenzo_@hotmail.com" class="fas fa-envelope" aria-label="Email"></a>
-          </div>
-      </div>
+<!-- Acceso directo al contenido para navegación por teclado. Conserva el destino #main. -->
+<a class="skip-link" href="#main"><span data-i18n="nav-skip">Skip to content</span></a>
+<!-- Cabecera compartida. Actualiza las cuatro páginas si cambias la marca o los enlaces. Los enlaces con # apuntan a los id de la portada. -->
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="/"><span class="brand-icon" aria-hidden="true"></span>Antonio Jose Lorenzo</a>
+    <nav id="site-navigation" aria-label="Main navigation">
+      <a href="/#about"><span data-i18n="nav-about">About</span></a>
+      <a href="/#experience"><span data-i18n="nav-experience">Experience</span></a>
+      <a href="/#work"><span data-i18n="nav-projects">Projects</span></a>
+      <a href="/#talks"><span data-i18n="talk-heading">Talks</span></a>
+      <a href="/#certifications"><span data-i18n="cert-nav-label">Certifications</span></a>
+      <a href="/#contact"><span data-i18n="nav-contact">Contact</span></a>
+    </nav>
+    <div class="header-actions">
+      <button id="language-toggle" class="control" type="button" aria-label="Switch to Spanish">ES</button>
+      <button id="menu" class="control" type="button" aria-expanded="false" aria-controls="site-navigation"><span data-i18n="nav-menu-open">Menu</span></button>
+    </div>
   </div>
-
-  <p class="credit">Designed <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/antoniojoselorenzo/">Antonio Jose Lorenzo</a></p>
-</section>
-<!-- footer section ends -->
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="/assets/js/language.js"></script>
-<script src="/assets/js/404.js"></script>
-
-
+</header>
+<main id="main" tabindex="-1">
+<section class="section shell not-found"><p>404</p><h1 data-i18n="error-404-heading">Page not found</h1>
+    <a class="button primary" href="/"><span data-i18n="experience-back">Back to portfolio</span></a></section>
+</main>
+<!-- Pie de página compartido. Repite los cambios de redes o ubicación en las demás páginas. -->
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div><a class="wordmark" href="/">Antonio Jose Lorenzo</a><p><span data-i18n="hero-location">Santo Domingo, Dominican Republic</span></p></div>
+    <div class="footer-links"><a href="https://github.com/Antonio-Jose-Lorenzo"><span class="social-icon social-icon--github" aria-hidden="true"></span>GitHub</a><a href="https://www.linkedin.com/in/antoniojoselorenzo/"><span class="social-icon social-icon--linkedin" aria-hidden="true"></span>LinkedIn</a></div>
+  </div>
+</footer>
 </body>
 </html>

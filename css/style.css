@@ -1,0 +1,309 @@
+/* Paleta, tipografía y sombras. Cambia las variables aquí para retocar todo el sitio. */
+:root {
+    color-scheme: dark;
+    --background: #16171a;
+    --surface: #202125;
+    --text: #f8f2eb;
+    --muted: #c1b8b1;
+    --line: #3b3838;
+    --accent: #e6a775;
+    --accent-highlight: #fac393;
+    --accent-soft: #302722;
+    --accent-ink: #24160f;
+    --control-border: #84756f;
+    --title-gradient: linear-gradient(105deg, #f8f2eb 0%, #f8f2eb 42%, #e6a775 100%);
+    --shadow: 0 18px 48px rgb(0 0 0 / 30%);
+    --sans: Inter, "Avenir Next", system-ui, sans-serif;
+    --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+/* Estilos globales, foco de teclado y ancho del contenido. */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 6rem; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.6 var(--sans); }
+main { min-height: 65vh; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent-highlight); outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+h2, .section h1 { font-size: clamp(2rem, 5vw, 3.45rem); letter-spacing: -.06em; }
+p { color: var(--muted); }
+.shell { width: min(1120px, calc(100% - 72px)); margin-inline: auto; }
+.section { padding-block: clamp(3.4rem, 7vw, 6.25rem); }
+.section-header { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem; }
+.section-header p { margin-top: .8rem; max-width: 62ch; font-size: 1.04rem; }
+
+/* Cabecera fija, marca, icono de Linux, navegación y enlace para saltar al contenido. */
+.site-header { position: sticky; z-index: 5; top: 0; border-bottom: 1px solid var(--line); background: #191a1d; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 4.6rem; }
+.wordmark { display: inline-flex; gap: .65rem; align-items: center; font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
+.brand-icon { display: grid; width: 2.25rem; height: 2.25rem; flex: none; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent); border: 1px solid #74533f; }
+.brand-icon::before { content: ""; width: 67%; height: 67%; background: currentColor; mask: url("../images/social/linux.svg") center / contain no-repeat; }
+@media (forced-colors: active) {
+    .brand-icon::before { forced-color-adjust: none; background: LinkText; }
+}
+#site-navigation, .header-actions { display: flex; align-items: center; gap: 1.6rem; }
+#site-navigation a { padding-block: .55rem; color: var(--muted); font-size: .92rem; font-weight: 650; text-decoration: none; }
+#site-navigation a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .35rem; }
+.control { min-width: 2.75rem; min-height: 2.75rem; color: var(--text); background: var(--surface); border: 1px solid var(--control-border); border-radius: .65rem; font: 700 .85rem var(--mono); }
+#menu { display: none; }
+.skip-link { position: fixed; z-index: 6; top: .5rem; left: 1rem; padding: .6rem 1rem; transform: translateY(-160%); border-radius: .5rem; background: var(--accent); color: var(--accent-ink); }
+.skip-link:focus { transform: none; }
+
+/* Portada, partículas, nombre, cargo, botones y redes. hero-name controla el color del nombre. */
+.hero {
+    position: relative;
+    isolation: isolate;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(ellipse at 6% 16%, #3a2923, transparent 56%),
+        radial-gradient(ellipse at 100% 72%, #29292e, transparent 49%);
+}
+.hero-particles { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+.hero-inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(2.7rem, 6vw, 5.2rem); }
+.hero-name { color: var(--accent-highlight); font: 710 clamp(.95rem, 1.9vw, 1.2rem)/1.35 var(--sans); letter-spacing: -.018em; }
+.hero h1 { max-width: 18ch; margin: .9rem 0 1.25rem; font-size: clamp(2.65rem, 5.4vw, 4.55rem); letter-spacing: -.055em; text-wrap: initial; line-height: 1.03; color: var(--text); }
+@supports (background-clip: text) {
+    .hero h1 { background: var(--title-gradient); background-clip: text; color: transparent; }
+}
+@media (forced-colors: active) {
+    .hero h1 { background: none; color: CanvasText; }
+    .hero-particles { visibility: hidden; }
+}
+.hero-description { max-width: 44ch; font-size: clamp(1.05rem, 2vw, 1.25rem); }
+.hero-actions, .hero-socials, .project-actions, .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.15rem; }
+.hero-actions { margin-top: 1.75rem; }
+.hero-socials { margin-top: 1.3rem; }
+.hero-socials a, .footer-links a { display: inline-flex; align-items: center; gap: .45rem; font-weight: 650; font-size: .88rem; text-decoration: none; }
+.social-icon { width: 1.15rem; height: 1.15rem; flex: none; background: var(--accent); mask: var(--social-logo) center / contain no-repeat; }
+.social-icon--linkedin { --social-logo: url("../images/social/linkedin.svg"); }
+.social-icon--github { --social-logo: url("../images/social/github.svg"); }
+@media (forced-colors: active) {
+    .social-icon { forced-color-adjust: none; background: LinkText; }
+}
+.hero-socials a:hover, .footer-links a:hover { text-decoration: underline; text-underline-offset: .3rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 2.9rem; border: 1px solid transparent; border-radius: .7rem; padding: .55rem 1rem; font-weight: 720; font-size: .91rem; line-height: 1.2; text-decoration: none; }
+.primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 5px 22px rgb(230 167 117 / 18%); }
+.primary:hover { background: #f3bc91; }
+.secondary { border-color: var(--control-border); background: var(--surface); color: var(--text); }
+.secondary:hover { border-color: var(--accent); }
+.button:disabled { opacity: .65; cursor: wait; }
+/* Retrato redondo. El recorte y su encuadre se ajustan en portrait-image y portrait img. */
+.portrait { width: min(100%, 24rem); justify-self: center; }
+.portrait-image { aspect-ratio: 1; overflow: hidden; border: .35rem solid #302722; border-radius: 50%; background: var(--surface); box-shadow: 0 0 0 1px #93674d, 0 0 52px rgb(230 167 117 / 14%), var(--shadow); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.portrait figcaption { margin-top: 1rem; display: flex; gap: .55rem; align-items: center; justify-content: center; text-align: center; color: var(--muted); font: 650 .76rem/1.35 var(--mono); }
+.portrait figcaption::before { content: ""; width: .55rem; height: .55rem; flex: none; border-radius: 50%; background: var(--accent-highlight); }
+
+/* Tarjetas de proyectos. El HTML de cada tarjeta se genera en script.js. */
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.project-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: .85rem; background: var(--surface); overflow: hidden; }
+.project-image { width: 100%; aspect-ratio: 2; object-fit: cover; object-position: top; background: #29282b; border-bottom: 1px solid var(--line); }
+.project-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: .85rem; padding: clamp(1rem, 3vw, 1.65rem); }
+.project-body :is(h2, h3) { font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.045em; }
+.project-body p { max-width: 53ch; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; list-style: none; }
+.tags li { padding: .25rem .52rem; border-radius: .25rem; font: 650 .72rem/1.35 var(--mono); background: var(--accent-soft); color: var(--accent); }
+.project-actions { margin-top: auto; padding-top: .35rem; }
+.text-link { color: var(--accent); font-size: .92rem; font-weight: 730; text-underline-offset: .24rem; }
+.section > .text-link { display: inline-block; margin-top: 1.5rem; }
+.project-status { grid-column: 1/-1; padding-block: 1.1rem; }
+
+/* Experiencia. position-list alinea los cargos de una misma organización. */
+.tonal { background: #1b1b1f; border-block: 1px solid var(--line); }
+.experience-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.experience-item { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+.experience-item { display: grid; grid-template-columns: minmax(9rem, 24%) 1fr; gap: .7rem 1.25rem; }
+.job-dates { font: 650 .82rem/1.6 var(--mono); color: var(--accent); }
+.company { font-size: .91rem; margin-bottom: .3rem; }
+.experience-item :is(h2, h3) { font-size: clamp(1.25rem, 3vw, 1.65rem); letter-spacing: -.04em; }
+.job-description { margin-top: .6rem; max-width: 67ch; }
+.position-list { list-style: none; margin: .55rem 0 0; padding: 0 0 0 1rem; border-left: 2px solid var(--control-border); }
+.position-list > li + li { margin-top: 1.1rem; }
+.position-dates { margin-top: .3rem; color: var(--accent); font: 650 .82rem/1.6 var(--mono); }
+/* Sobre mí, habilidades, certificados y listas desplegables. */
+.about-summary { padding-block: clamp(2.5rem, 5vw, 4.25rem); }
+.about-summary .section-header { margin-bottom: 0; }
+.qualifications { border-top: 1px solid var(--line); }
+.skill-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; list-style: none; padding: 0; margin: 0; }
+.skill-grid li { padding: 1rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--surface); }
+.skill-grid h3 { margin-bottom: .4rem; font-size: 1rem; text-wrap: initial; }
+.skill-grid p { font-size: .92rem; }
+.credentials { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.credentials h3 { margin: 0; font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.credential-grid { margin-bottom: .75rem; }
+.credential-grid .credential-category { margin: 0 0 .4rem; color: var(--accent); }
+.credential-grid h4 { margin: 0 0 .4rem; font-size: 1rem; }
+.credential-grid h4 .text-link { font-size: inherit; }
+.credentials details { border-bottom: 1px solid var(--line); padding: .85rem .15rem; }
+.credentials summary { cursor: pointer; font-weight: 720; }
+.credential-list { padding: 0; margin: .65rem 0; list-style: none; }
+.credential-list li { display: flex; align-items: baseline; justify-content: space-between; gap: .7rem; padding-block: .45rem; }
+.credential-list div > span { display: block; color: var(--muted); font-size: .88rem; }
+.credential-list a { font-size: .86rem; flex: none; }
+
+/* Contacto y pie de página. contact-actions permite que los botones pasen a otra línea. */
+.contact { background: #1b1b1f; border-top: 1px solid var(--line); }
+.contact p { max-width: 55ch; margin-block: .8rem; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.35rem; }
+.site-footer { padding-block: 1.6rem; border-top: 1px solid var(--line); }
+.footer-inner { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+.footer-inner p { margin-top: .14rem; font-size: .83rem; }
+.not-found .button { margin-top: 1.15rem; }
+
+/* Adaptación a pantallas pequeñas. El menú se compacta a 850 px y las cuadrículas se apilan a 680 px. */
+@media (max-width: 850px) {
+    .shell { width: calc(100% - 44px); }
+    .hero-inner { gap: 2rem; }
+    #site-navigation { gap: .95rem; }
+}
+@media (max-width: 850px) {
+    .header-inner { gap: .55rem; min-height: 4.15rem; }
+    .header-actions { gap: .4rem; }
+    #menu { display: block; padding-inline: .55rem; }
+    #site-navigation { display: none; position: absolute; top: 100%; right: 0; left: 0; padding: .5rem 18px 1rem; max-height: calc(100vh - 4.15rem); max-height: calc(100dvh - 4.15rem); overflow-y: auto; background: var(--background); border-bottom: 1px solid var(--line); }
+    #site-navigation.is-open { display: grid; gap: .25rem; }
+    #site-navigation a { display: flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 680px) {
+    .shell { width: calc(100% - 36px); }
+    .brand-icon { width: 1.8rem; height: 1.8rem; }
+    .wordmark { gap: .42rem; font-size: .87rem; }
+    .hero-inner, .project-grid, .skill-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero h1 { font-size: clamp(2.3rem, 8.5vw, 3.8rem); }
+    .portrait { width: min(78%, 18rem); }
+    .section-header { flex-direction: column; align-items: flex-start; margin-bottom: 1.35rem; }
+    .experience-item { grid-template-columns: 1fr; gap: .28rem; }
+    .credential-list li { align-items: flex-start; }
+}
+
+/* Icono decorativo de los enlaces. */
+.icon-arrow {
+    display: inline-block;
+    width: .45em;
+    height: .45em;
+    margin-left: .25em;
+    border-top: .13em solid currentColor;
+    border-right: .13em solid currentColor;
+    transform: translateY(-.1em) rotate(45deg);
+}
+.icon-arrow.down { transform: translateY(-.13em) rotate(135deg); }
+
+/* Tarjeta de ponencia y adaptación a una columna. */
+.talk-card {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 1rem 1.5rem;
+    padding: clamp(1rem, 3vw, 1.65rem);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: .85rem;
+}
+.talk-card h3 { font-size: clamp(1.25rem, 3vw, 1.65rem); letter-spacing: -.035em; text-wrap: initial; }
+.talk-cover { display: block; width: 100%; height: auto; border-radius: .55rem; }
+.talk-card p { margin-top: .55rem; }
+.talk-event { margin-bottom: .75rem; }
+.talk-event p { margin-top: .1rem; font-size: .9rem; }
+.talk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; margin-top: 1rem; }
+@media (max-width: 680px) {
+    .talk-card { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Animaciones de portada y controles, sujetas a la preferencia de movimiento del sistema. */
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+
+    .hero-copy > * {
+        animation: hero-enter .88s cubic-bezier(.22, .8, .3, 1) var(--entrance-delay, 0ms) backwards;
+    }
+    .hero-copy:focus-within > * { animation-duration: 1ms; animation-delay: 0ms; }
+    .hero-copy > h1 { --entrance-delay: 115ms; }
+    .hero-description { --entrance-delay: 230ms; }
+    .hero-actions { --entrance-delay: 345ms; }
+    .hero-socials { --entrance-delay: 455ms; }
+    .portrait { animation: portrait-enter 1.12s cubic-bezier(.22, .8, .3, 1) 120ms backwards; }
+    .portrait-frame { position: relative; }
+    .portrait-image { position: relative; }
+    .portrait-image::after {
+        position: absolute;
+        inset: 0;
+        border: 2px solid var(--accent-highlight);
+        border-radius: inherit;
+        box-shadow: inset 0 0 25px rgb(250 195 147 / 36%);
+        content: "";
+        pointer-events: none;
+        opacity: 0;
+        animation: portrait-glow 1.35s ease-out .25s;
+    }
+
+    .button, .control {
+        transition: transform .22s ease, background-color .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+    .button:active, .control:active { transform: scale(.97); }
+    .icon-arrow { transition: translate .22s ease; }
+    .button:focus-visible .icon-arrow { translate: .15rem; }
+    .button:focus-visible .icon-arrow.down { translate: 0 .15rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    .portrait-frame::before, .portrait-frame::after {
+        position: absolute;
+        inset: -.49rem;
+        border: 2px solid transparent;
+        border-radius: 50%;
+        border-top-color: var(--accent-highlight);
+        border-right-color: rgb(230 167 117 / 55%);
+        pointer-events: none;
+        content: "";
+        animation: portrait-orbit 6s linear infinite paused;
+    }
+    .portrait-frame::after {
+        inset: -.94rem;
+        border-width: 1px;
+        border-top-color: rgb(230 167 117 / 62%);
+        border-right-color: transparent;
+        animation-duration: 9s;
+        animation-direction: reverse;
+    }
+    .hero.is-animating .portrait-frame::before,
+    .hero.is-animating .portrait-frame::after { animation-play-state: running; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 850px) {
+    #site-navigation.is-open:not(:focus-within) { animation: menu-enter .24s ease-out; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+    .button:hover { transform: translateY(-5px); }
+    .button:hover:active { transform: scale(.97); }
+    .button:hover .icon-arrow { translate: .15rem; }
+    .button:hover .icon-arrow.down { translate: 0 .15rem; }
+    .control:hover { border-color: var(--accent); }
+    :is(.project-card, .talk-card, .skill-grid > li) {
+        transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+    }
+    :is(.project-card, .talk-card, .skill-grid > li):hover {
+        transform: translateY(-7px);
+        border-color: var(--control-border);
+        box-shadow: var(--shadow);
+    }
+}
+
+/* Inicio y recorrido visual de las animaciones. El fundido al bajar se configura en section-motion.js. */
+@keyframes hero-enter {
+    from { opacity: .18; transform: translateY(38px); }
+}
+@keyframes portrait-enter {
+    from { opacity: .25; transform: translateY(20px) scale(.88); }
+}
+@keyframes portrait-glow {
+    32% { opacity: .72; }
+}
+@keyframes portrait-orbit {
+    to { transform: rotate(1turn); }
+}
+@keyframes menu-enter {
+    from { opacity: .55; transform: translateY(-8px); }
+}

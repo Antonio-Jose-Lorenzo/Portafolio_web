@@ -6,7 +6,7 @@ Este es mi portafolio personal. Aquí comparto un poco sobre mí, mi experiencia
 
 ![Página de inicio del portafolio](assets/images/readme/inicio.png)
 
-![Sección de habilidades del portafolio](assets/images/readme/habilidades.png)
+![Sección de habilidades del portafolio](assets/images/inicio.png)
 
 ## Idiomas
 
@@ -30,6 +30,18 @@ Si reemplazas los archivos, conserva sus nombres o actualiza las rutas en `index
 - Las habilidades se cargan desde `skills.json` y las certificaciones desde `certifications.json`.
 - Para actualizar la colección completa de certificados, cambia el enlace en `index.html`.
 
-## Probar el sitio
 
-Sirve la carpeta del proyecto con un servidor HTTP local para probar las páginas, los archivos y el cambio de idioma. Abrir los archivos HTML directamente puede impedir que se carguen algunos datos.
+## Author
+
+**Antonio Jose Lorenzo**  
+[LinkedIn](https://www.linkedin.com/in/antoniojoselorenzo)
+
+[portfolio web](https://antoniojlorenzodev.vercel.app/)
+
+
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Antonio Jose Lorenzo.

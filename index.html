@@ -1,450 +1,215 @@
-<!DOCTYPE html>
-<html lang="en" data-title-key="title-home">
+<!doctype html>
+<html lang="en" data-title="meta-index-title">
+<!-- Metadatos para navegador y vistas previas. Las claves data-title y data-description se traducen en language.js. -->
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the portfolio of Antonio Jose Lorenzo, an IT support professional focused on Linux administration, databases, and data analytics." data-i18n-content="description-home" />
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
-    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
-    <title>Portfolio | Antonio Jose Lorenzo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Antonio Jose Lorenzo. IT infrastructure, systems administration, automation and monitoring." data-description="meta-index-description">
+  <meta property="og:title" content="Antonio Jose Lorenzo | IT Infrastructure">
+  <meta property="og:description" content="Portfolio of Antonio Jose Lorenzo. IT infrastructure, systems administration, automation and monitoring.">
+  <meta name="theme-color" content="#16171a">
+  
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/language.js" defer></script>
+  <script src="./assets/js/script.js" defer></script>
+  <script src="./assets/js/hero-particles.js" defer></script>
+  <script src="./assets/js/section-motion.js" defer></script>
+  <title>Antonio Jose Lorenzo | IT Infrastructure</title>
 </head>
 <body>
-
-<!-- pre loader -->
-<!-- <div class="loader-container">
-  <img draggable="false" src="./assets/images/preloader.gif" alt="">
-</div> -->
-
-<!-- navbar starts -->
-<header>
-        <a href="./" class="logo"><i class="fab fa-dev"></i> Antonio Jose Lorenzo</a>
-
-        <nav class="navbar" id="site-navigation" aria-label="Main navigation">
-            <ul>
-            <li><a class="active" href="#home" data-i18n="nav-home">Home</a></li>
-            <li><a href="#about" data-i18n="nav-about">About</a></li>
-            <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
-            <li><a href="#certifications" data-i18n="nav-certifications">Certifications</a></li>
-            <li><a href="#education" data-i18n="nav-education">Education</a></li>
-            <li><a href="#work" data-i18n="nav-work">Work</a></li>
-            <li><a href="#experience" data-i18n="nav-experience">Experience</a></li>
-            <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="header-actions">
-          <button id="menu" class="fas fa-bars" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation"></button>
-          <!-- A compact locale control sits beside the mobile menu and after navigation on desktop. -->
-          <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish"><span>ES</span></button>
-        </div>
+<!-- Acceso directo al contenido para navegación por teclado. Conserva el destino #main. -->
+<a class="skip-link" href="#main"><span data-i18n="nav-skip">Skip to content</span></a>
+<!-- Cabecera compartida. Actualiza las cuatro páginas si cambias la marca o los enlaces. Los enlaces con # apuntan a los id de la portada. -->
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="./"><span class="brand-icon" aria-hidden="true"></span>Antonio Jose Lorenzo</a>
+    <nav id="site-navigation" aria-label="Main navigation">
+      <a href="#about"><span data-i18n="nav-about">About</span></a>
+      <a href="#experience"><span data-i18n="nav-experience">Experience</span></a>
+      <a href="#work"><span data-i18n="nav-projects">Projects</span></a>
+      <a href="#talks"><span data-i18n="talk-heading">Talks</span></a>
+      <a href="#certifications"><span data-i18n="cert-nav-label">Certifications</span></a>
+      <a href="#contact"><span data-i18n="nav-contact">Contact</span></a>
+    </nav>
+    <div class="header-actions">
+      <button id="language-toggle" class="control" type="button" aria-label="Switch to Spanish">ES</button>
+      <button id="menu" class="control" type="button" aria-expanded="false" aria-controls="site-navigation"><span data-i18n="nav-menu-open">Menu</span></button>
+    </div>
+  </div>
 </header>
-<!-- navbar ends -->
-
-
-<!-- hero section starts -->
-<section class="home" id="home">
-    <div id="particles-js"></div>
-
-    <div class="content">
-    <h1><span data-i18n="hero-greeting">Hello,</span><br/> <span data-i18n="hero-name-prefix">I'm Antonio Jose</span> <span>Lorenzo</span></h1>
-    <p><span class="hero-intro" data-i18n="hero-intro">I specialize in</span> <span class="typing-text">IT support</span></p>
-    <a href="#about" class="btn"><span data-i18n="hero-cta">About Me</span>
-      <i class="fas fa-arrow-circle-down"></i>
-    </a>
-    <div class="socials">
-        <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/antoniojoselorenzo/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
-          <li><a class="github" aria-label="GitHub" href="https://github.com/Antonio-Jose-Lorenzo" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-          <li><a class="mega" aria-label="Mega" href="https://acortar.link/xaqHsU" target="_blank" rel="noopener noreferrer"><i class="fas fa-cloud-upload-alt" aria-hidden="true"></i></a></li>
-        </ul>
+<main id="main" tabindex="-1">
+<!-- PORTADA. El nombre se edita aquí. El cargo y la presentación usan data-i18n y se mantienen en assets/js/language.js. -->
+<section class="hero" id="home">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <p class="hero-name">Antonio Jose Lorenzo <span aria-hidden="true">🐧</span></p>
+      <h1 data-i18n="hero-headline">Linux & Windows Server Administrator</h1>
+      <p data-i18n="hero-summary" class="hero-description">If you can imagine it, you can build it.</p>
+<!-- Acciones principales. Para reemplazar los CV, conserva los nombres de los PDF o actualiza href, data-resume-en y data-resume-es. -->
+      <div class="hero-actions">
+        <a class="button primary" href="#work"><span data-i18n="hero-cta-projects">View projects</span> <span class="icon-arrow down" aria-hidden="true"></span></a>
+        <a class="button secondary" href="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV_English.pdf" download data-resume-en="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV_English.pdf" data-resume-es="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV.pdf"><span data-i18n="hero-cta-resume">Download résumé</span> <span class="icon-arrow" aria-hidden="true"></span></a>
       </div>
+      <div class="hero-socials"><a href="https://www.linkedin.com/in/antoniojoselorenzo/"><span class="social-icon social-icon--linkedin" aria-hidden="true"></span>LinkedIn</a><a href="https://github.com/Antonio-Jose-Lorenzo"><span class="social-icon social-icon--github" aria-hidden="true"></span>GitHub</a></div>
     </div>
-<div class="image">
-    <img draggable="false" class="tilt" src="./assets/laptopwave.png" alt="Illustrated portrait of Antonio Jose Lorenzo with a gorilla">
-</div>
-</section>
-<!-- hero section ends -->
-
-
-<!-- about section starts -->
-<section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> <span data-i18n="about-heading">About Me</span></h2>
-    
-    <div class="row">
-
-    <div class="image portrait">
-        <img draggable="false" class="tilt" src="./assets/images/educat/foto_perfil.jpeg" alt="Antonio Jose Lorenzo" loading="lazy">
-    </div>
-    <div class="content">
-        <h3><span data-i18n="about-name">I'm Antonio Jose Lorenzo</span> <i class="fab fab fa-linux"></i></h3>
-        <span class="tag"><span data-i18n="about-role">IT Support Specialist · GNU/Linux Administrator</span> <i class="fas fa-database" aria-hidden="true"></i></span>
-        
-        <p data-i18n="about-description">IT specialist with 6 years of experience in GNU/Linux administration, databases, and data analytics with Power BI. Focused on automation, monitoring, and infrastructure optimization to ensure high availability and security across telecommunications, technology, and public safety environments.</p>
-
-        
-        <div class="box-container">
-            <div class="box">
-              <p><span data-i18n="about-age">Age:</span> 23</p>
-              <p><span data-i18n="about-phone">Phone:</span> <a href="tel:+18094073176">+1 (809) 407-3176</a></p>
-            </div>
-            <div class="box">
-              <p><span data-i18n="about-email">Email:</span> <a href="mailto:Antoniojoselorenzo_@hotmail.com">Antoniojoselorenzo_@hotmail.com</a></p>
-              <p><span data-i18n="about-location">Location:</span> <span data-i18n="about-location-value">Santo Domingo, Dominican Republic</span></p>
-            </div>
-        </div>
-        
-        <!-- The selected language chooses one matching CV, so the other version is not shown. -->
-        <div class="resumebtn">
-          <a id="resume-link" class="btn" href="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV_English.pdf" target="_blank" rel="noopener noreferrer" data-resume-en="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV_English.pdf" data-resume-es="./experience/RESUMECV/Antonio_Jose_Lorenzo_CV.pdf">
-            <span data-i18n="resume-link">View my CV</span>
-            <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
-        </div>
-        
-    </div>
-    </div>
-</section>
-<!-- about section ends -->
-
-<!-- skills section starts -->
-<section class="skills" id="skills">
-
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> <span data-i18n="skills-heading">Skills &amp; Abilities</span></h2>
-
-    <div class="container">
-          <div class="row" id="skillsContainer">
-
-            <!-- <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
-                <span>AdobeXD</span>
-              </div>
-            </div> -->
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/96/000000/linux--v1.png" alt="linux"/>
-                <span>Linux</span>
-              </div>
-            </div>
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/fluency/96/mysql-logo.png" alt="mysql-logo"/>
-                <span>Mysql</span>
-              </div>
-            </div>
-            
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/96/docker.png" alt="docker"/>
-                <span>Docker</span>
-              </div>
-            </div>
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/fluency/96/000000/bash.png" alt="bash"/>
-                <span>Bash</span>
-              </div>
-            </div>
-
-            <div class="bar">
-              <div class="info">
-               <img src="https://img.icons8.com/color/96/000000/oracle-logo.png" alt="oracle-logo"/>
-               <span>OracleSQL</span>
-              </div>
-            </div>
-            
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/96/python--v1.png" alt="python--v1"/>
-                <span>Python</span>
-              </div>
-            </div>
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/fluency/96/javascript.png" alt="javascript"/>
-                <span>JavaScript</span>
-              </div>
-            </div>
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/plasticine/96/000000/postgreesql.png" alt="postgreesql"/>
-                <span>PostgreSQL</span>
-              </div>
-            </div>
+<!-- Foto circular. Cambia src y alt si sustituyes la foto, y usa las dimensiones reales en width y height. -->
+    <figure class="portrait">
+      <div class="portrait-frame">
+        <div class="portrait-image"><img src="./assets/images/educat/foto_perfil.jpeg" alt="Antonio Jose Lorenzo" width="1024" height="864" fetchpriority="high"></div>
       </div>
-      <button id="skills-toggle" class="skills-toggle" type="button" aria-expanded="false" aria-controls="skillsContainer" hidden>
-        <span data-i18n="skills-more">View all skills</span>
-        <i class="fas fa-chevron-down" aria-hidden="true"></i>
-      </button>
-</div>
-</section>
-<!-- skills section ends -->
-
-<!-- Feature selected certifications here and link to the complete public collection on MEGA. -->
-<section class="certifications" id="certifications">
-  <h2 class="heading"><i class="fas fa-award" aria-hidden="true"></i> <span data-i18n="certifications-heading">Certifications</span></h2>
-  <div class="certification-carousel">
-    <button id="certifications-previous" class="certification-arrow" type="button" data-i18n-aria="certifications-previous" aria-label="Previous certification" hidden>
-      <i class="fas fa-chevron-left" aria-hidden="true"></i>
-    </button>
-    <div class="certification-list" id="certificationsContainer" role="region" data-i18n-aria="certifications-list" aria-label="Certifications" tabindex="0">
-      <p class="certifications-state" data-i18n="certifications-loading">Loading certifications...</p>
-    </div>
-    <button id="certifications-next" class="certification-arrow" type="button" data-i18n-aria="certifications-next" aria-label="Next certification" hidden>
-      <i class="fas fa-chevron-right" aria-hidden="true"></i>
-    </button>
+      <figcaption><span data-i18n="hero-location">Santo Domingo, Dominican Republic</span></figcaption>
+    </figure>
   </div>
-  <a class="certifications-view-all" href="https://mega.nz/folder/SqIxgI4B#Fj3HjSYfvvZKahTyoMxoJQ" target="_blank" rel="noopener noreferrer" data-i18n="certifications-view-all">View all certifications</a>
 </section>
-<!-- certifications section ends -->
-
-
-<!-- education section starts -->
-<section class="education" id="education">
-
-  <h2 class="heading"><i class="fas fa-graduation-cap"></i> <span data-i18n="education-heading">My Education</span></h2>
-
-    <p class="qoute" data-i18n="education-quote">Education is not the learning of facts, but the training of the mind to think.</p>
-
-    <div class="box-container">
-
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="./assets/images/educat/ITSC-780x470.jpg" alt="">
-        </div>
-        <div class="content">
-        <h3 data-i18n="education-degree">Higher Technician in Computer Support</h3>
-        <p>Superior Technical Institute Community (ITSC)</p>
-        <h4 data-i18n="education-year-itsc">Egresado</h4>
-        </div>
-    </div>
-
-    <div class="box">
-      <div class="image">
-      <img draggable="false" src="./assets/images/educat/2018-06-08.jpg" alt="">
-      </div>
-      <div class="content">
-      <h3 data-i18n="education-highschool-degree">Technical High School Diploma in IT</h3>
-      <p>Instituto Politécnico Lic JUAN DE LOS SANTOS</p>
-      <h4 data-i18n="education-year-highschool">2019</h4>
-      </div>
-    </div>
-
-</div>
+<!-- SOBRE MÍ. Edita las claves about-copy y about-focus en ambos idiomas. -->
+<section class="section shell about-summary" id="about" tabindex="-1">
+  <div class="section-header"><div><h2 data-i18n="about-heading">About me</h2>
+  <p data-i18n="about-copy">I have six years of experience in IT infrastructure and systems administration across education, healthcare and technology services. My work covers servers, databases, networks and the services that teams rely on every day.</p>
+    <p data-i18n="about-focus">I’m building on that experience through DevOps and cloud labs focused on Kubernetes, AWS and Azure.</p></div></div>
 </section>
-<!-- education section ends -->
-
-
-<!-- work project section starts -->
-<section class="work" id="work">
-
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> <span data-i18n="projects-heading">Selected Projects</span></h2>
-
-  <div class="box-container">
-
-    <!-- <div class="box tilt">
-      <img draggable="false" src="./assets/images/projects/portfolio1.PNG" alt="" />
-      <div class="content">
-        <div class="tag">
-        <h3>Portfolio Website</h3>
-        </div>
-        <div class="desc">
-          <p>Personal portfolio website. Don't need much info about it, just scroll down. You're here only!</p>
-          <div class="btns">
-            <a href="#" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-          </div>
-        </div>
+<!-- EXPERIENCIA RESUMIDA. Duplica un li.experience-item para otra empresa. Usa position-list para agrupar cargos de una misma empresa. -->
+<div class="tonal"><section class="section shell" id="experience" tabindex="-1">
+  <div class="section-header"><div><h2 data-i18n="experience-heading">Professional experience</h2></div><a class="button secondary" href="./experience/"><span data-i18n="experience-view-all">View experience</span> <span class="icon-arrow" aria-hidden="true"></span></a></div>
+  <ol class="experience-list">
+    <li class="experience-item experience-group">
+      <p data-i18n="ipes-tenure" class="job-dates">Jan 2024 – Present</p>
+      <div>
+        <p class="company">Instituto Policial de Educación Superior (IPES)</p>
+        <ol class="position-list" role="list">
+          <li>
+            <h3 data-i18n="ipes-role">Systems Administrator</h3>
+            <p data-i18n="ipes-dates" class="position-dates">Apr 2025 – Present</p>
+            <p data-i18n="ipes-description" class="job-description">Administer Linux and Windows Server, Active Directory, Moodle and MySQL. Deploy Docker services and manage virtual environments with Proxmox VE.</p>
+          </li>
+          <li>
+            <h3 data-i18n="ipes-officer-role">Police Officer</h3>
+            <p data-i18n="ipes-officer-dates" class="position-dates">Jan 2024 – Apr 2025</p>
+          </li>
+        </ol>
       </div>
-    </div> -->
-
-</div>
-
-<div class="viewall">
-  <a href="./projects/" class="btn"><span data-i18n="projects-all">View All Projects</span>
-    <i class="fas fa-arrow-right"></i>
-</a>
-</div>
-
-</section>
-<!-- work project section ends -->
-
-<!-- experience section starts -->
-<section class="experience" id="experience">
-
-  <h2 class="heading"><i class="fas fa-briefcase"></i> <span data-i18n="experience-heading">Experience</span></h2>
-
-  <div class="timeline">
-
-      <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Instituto Policial de Educación Superior IPES</h2>
-        </div>
-        <div class="desc">
-            <h3 data-i18n="experience-admin">GNU/LINUX Systems Administrator</h3>
-            <p data-i18n="experience-current-dates">April 2024 - Present</p>
-        </div>
+    </li>
+    <li class="experience-item">
+      <p data-i18n="centro-dates" class="job-dates">Mar 2023 – Dec 2024</p>
+      <div>
+        <p class="company">Centro Médico María Dolores</p>
+        <h3 data-i18n="centro-role">Systems Administrator</h3>
+        <p data-i18n="centro-description" class="job-description">Administered the IT infrastructure, networks and databases supporting the medical center and its healthcare management system, Sinergia.</p>
       </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Call Plus Solution</h2>
-        </div>
-        <div class="desc">
-            <h3 data-i18n="experience-support">IT Support</h3>
-            <p data-i18n="experience-first-dates">January 2021 - February 2022</p>
-        </div>
+    </li>
+    <li class="experience-item">
+      <p data-i18n="distosa-dates" class="job-dates">Feb 2022 – Nov 2022</p>
+      <div>
+        <p class="company">DISTOSA, SRL (Toshiba LATAM)</p>
+        <h3 data-i18n="distosa-role">IT Infrastructure Specialist</h3>
+        <p data-i18n="distosa-description" class="job-description">Led the planning and installation of PaperCut. Maintained print services and provided technical support to end users.</p>
       </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>DISTOSA, SRL (Toshiba LATAM)</h2>
-        </div>
-        <div class="desc">
-            <h3 data-i18n="experience-admin">Systems Administrator and IT Support</h3>
-            <p data-i18n="experience-second-dates">February 2022 - October 2022</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="morebtn">
-    <!-- The detail page renders every available position directly as visible timeline cards. -->
-    <a href="./experience/" class="btn"><span data-i18n="experience-all">View All Experience</span>
-      <i class="fas fa-arrow-right"></i>
-  </a>
-  </div>
-
-</section>
-<!-- experience section ends -->
-
-<!-- contact section starts -->
-<section class="contact" id="contact">
+    </li>
+  </ol>
   
-  <h2 class="heading"><i class="fas fa-headset"></i> <span data-i18n="contact-heading">Get in Touch</span></h2>
-
-  <div class="container">
-    <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assets/contact1.png" alt="">
-      </div>
-    <form id="contact-form">
-      
-      <div class="form-group">
-        <div class="field">
-        <input type="text" name="name" placeholder="Name" aria-label="Your name" data-i18n-placeholder="form-name" data-i18n-aria="form-name-aria" autocomplete="name" required>
-          <i class='fas fa-user'></i>
-        </div>
-        <div class="field">
-          <input type="email" name="email" placeholder="Email" aria-label="Your email address" data-i18n-placeholder="form-email" data-i18n-aria="form-email-aria" autocomplete="email" required>
-          <i class='fas fa-envelope'></i>
-        </div>
-        <div class="field">
-          <input type="tel" name="phone" placeholder="Phone (optional)" aria-label="Your phone number (optional)" data-i18n-placeholder="form-phone" data-i18n-aria="form-phone-aria" autocomplete="tel">
-          <i class='fas fa-phone-alt'></i>
-        </div>
-        <div class="message">
-        <textarea placeholder="Message" name="message" aria-label="Your message" data-i18n-placeholder="form-message" data-i18n-aria="form-message-aria" required></textarea>
-        <i class="fas fa-comment-dots"></i>
-        </div>
-        </div>
-      <div class="button-area">
-        <button type="submit">
-          <span data-i18n="form-submit">Submit</span> <i class="fa fa-paper-plane"></i></button>
-      </div>
-      <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
-    </form>
+</section></div>
+<!-- PROYECTOS. La cuadrícula se genera desde projects/projects.json. El orden del archivo es el orden de las tarjetas. -->
+<section class="section shell" id="work" tabindex="-1">
+  <div class="section-header"><div><h2 data-i18n="projects-selected-heading">Selected projects</h2><p data-i18n="projects-intro">Tools and labs I’ve built for systems administration and automation.</p></div><a class="button secondary" href="./projects/"><span data-i18n="projects-all-heading">All projects</span> <span class="icon-arrow" aria-hidden="true"></span></a></div>
+  <div class="project-grid" data-projects="./projects/projects.json" data-images="./assets/images/projects/" aria-live="polite">
+    <p class="project-status"><span data-i18n="projects-loading">Loading projects…</span></p>
   </div>
-  </div>
+  <noscript><p><a href="https://github.com/Antonio-Jose-Lorenzo">GitHub <span class="icon-arrow" aria-hidden="true"></span></a></p></noscript>
 </section>
-<!-- contact section ends -->
-
-
-<!-- footer section starts -->
-<section class="footer">
-
-  <div class="box-container">
-
-      <div class="box">
-          <h3>Antonio Jose Lorenzo</h3>
-          <p data-i18n="footer-description">Thank you for visiting my personal portfolio website. Connect with me over socials. Keep Rising 🚀</p>
+<div class="qualifications">
+<!-- CHARLAS. Duplica article.talk-card para añadir una ponencia. Actualiza imagen, evento y enlaces. Asigna claves de traducción únicas. -->
+<section class="section shell" id="talks" tabindex="-1">
+  <div class="section-header">
+    <h2 data-i18n="talk-heading">Talks</h2>
+    <a class="button secondary" href="https://sessionize.com/antonio-jose-lorenzo/"><span data-i18n="talk-speaker-link">Speaker profile on Sessionize</span> <span class="icon-arrow" aria-hidden="true"></span></a>
+  </div>
+  <article class="talk-card">
+    <img class="talk-cover" src="./assets/talks/del-servidor-al-usuario.webp" width="960" height="536" alt="" loading="lazy" decoding="async">
+    <div>
+      <div class="talk-event"><strong>Containers Day 2026</strong><p data-i18n="talk-meta">August 22, 2026 · Santiago, Dominican Republic</p></div>
+      <h3 data-i18n="talk-title">From Server to User: How Infrastructure Shapes the Digital Experience</h3>
+      <p data-i18n="talk-description">I shared how decisions about servers, databases and IT operations affect the performance, availability and security that users experience.</p>
+      <div class="talk-actions">
+        <a class="button primary" href="./assets/talks/del-servidor-al-usuario.pptx" download><span data-i18n="talk-slides">Download slides (PPTX · 22 MB)</span></a>
+        <a class="text-link" href="https://containers.day/speakers/antonio-jos%C3%A9-lorenzo-30d893ef-20b5-4402-b640-4beffd454e57/"><span data-i18n="talk-link">View talk at Containers Day</span></a>
       </div>
-
-      <div class="box">
-          <h3 data-i18n="footer-quick-links">Quick links</h3>
-          <a href="#home"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-home">Home</span></a>
-          <a href="#about"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-about">About</span></a>
-          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-skills">Skills</span></a>
-          <a href="#certifications"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-certifications">Certifications</span></a>
-          <a href="#education"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-education">Education</span></a>
-          <a href="#work"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-work">Work</span></a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> <span data-i18n="nav-experience">Experience</span></a>
-      </div>
-
-      <div class="box">
-          <h3 data-i18n="footer-contact">Contact info</h3>
-          <p> <i class="fas fa-phone"></i> +1 (809) 407-3176</p>
-          <p> <i class="fas fa-envelope"></i> Antoniojoselorenzo_@hotmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i> <span data-i18n="about-location-value">Santo Domingo, Dominican Republic</span></p>
-          <div class="share">
-
-            <a href="https://www.linkedin.com/in/antoniojoselorenzo/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"></a>
-              <a href="https://github.com/Antonio-Jose-Lorenzo" class="fab fa-github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"></a>
-              <a href="mailto:Antoniojoselorenzo_@hotmail.com" class="fas fa-envelope" aria-label="Mail"></a>
-        </div>
     </div>
-</div>
-
-         <p class="credit">Designed <i class="fa fa-heart pulse" aria-hidden="true"></i> by <a href="https://www.linkedin.com/in/antoniojoselorenzo/">Antonio Jose Lorenzo</a></p>
+  </article>
 </section>
-<!-- footer section ends -->
-
-
-<!-- scroll top btn -->
-<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
-
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- typed.js cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- particle.js links -->
-<script src="./assets/js/particles.min.js"></script>
-<script src="./assets/js/app.js"></script>
-
-<!-- vanilla tilt.js links -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- scroll reveal anim -->
-<script src="https://unpkg.com/scrollreveal"></script>
-
-<script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
-    ></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="./assets/js/language.js"></script>
-<script src="./assets/js/script.js"></script>
-
+</div>
+<div class="qualifications">
+<!-- HABILIDADES. Duplica un li dentro de skill-grid para añadir una categoría. Los nombres de tecnologías se editan aquí. -->
+<section class="section shell" id="skills">
+  <div class="section-header"><h2 data-i18n="skills-heading">Technical skills</h2></div>
+  <ul class="skill-grid">
+    <li><h3 data-i18n="skills-systems">Systems &amp; services</h3><p>GNU/Linux · Windows Server · Active Directory · Nginx · Moodle</p></li>
+    <li><h3 data-i18n="skills-virtualization">Virtualization &amp; containers</h3><p>Proxmox VE · Docker</p></li>
+    <li><h3 data-i18n="skills-automation">Automation &amp; version control</h3><p>Bash · Python · PowerShell · Git</p></li>
+    <li><h3 data-i18n="skills-monitoring">Monitoring &amp; databases</h3><p>Prometheus · Grafana · MySQL · PostgreSQL · Oracle · Power BI</p></li>
+    <li><h3 data-i18n="skills-networking">Networking &amp; operations</h3><p>DNS · DHCP · Firewall · Backups · Issabel PBX</p></li>
+    <li><h3 data-i18n="skills-cloud-learning">Cloud &amp; DevOps labs</h3><p>Kubernetes · AWS · Azure</p></li>
+  </ul>
+<!-- CERTIFICACIONES. Las destacadas están en credential-grid y las demás en el primer details. Edita sus enlaces directamente en este HTML. -->
+  <section class="credentials" id="certifications" tabindex="-1">
+    <div class="section-header">
+      <h3 data-i18n="cert-nav-label">Certifications</h3>
+      <a class="button secondary" href="https://www.credly.com/users/antonio-jose-lorenzo.6801d410/badges/credly"><span data-i18n="cert-credly-link">View my badges on Credly</span> <span class="icon-arrow" aria-hidden="true"></span></a>
+    </div>
+    <ul class="skill-grid credential-grid" role="list">
+      <li>
+        <p class="credential-category" data-i18n="cert-category-linux">Linux</p>
+        <h4><a class="text-link" href="https://coursera.org/share/760a6d37aa6ff8cddcd132c3d0ba8c3c">Fundamentals of Red Hat Enterprise Linux</a></h4>
+        <p>Red Hat and Coursera</p>
+      </li>
+      <li>
+        <p class="credential-category" data-i18n="cert-category-cloud">Cloud</p>
+        <h4><a class="text-link" href="https://www.coursera.org/account/accomplishments/verify/7VSA2Z6WNKHZ">AWS Cloud Technical Essentials</a></h4>
+        <p>Amazon Web Services and Coursera</p>
+      </li>
+      <li>
+        <p class="credential-category" data-i18n="cert-category-databases">Databases</p>
+        <h4><a class="text-link" href="https://www.credly.com/badges/a48c4f6b-8a4f-4c41-9142-62efce5f3542/public_url">MongoDB Sharding Strategies</a></h4>
+        <p>MongoDB University</p>
+      </li>
+    </ul>
+    <details><summary><span data-i18n="cert-heading">More certifications and courses</span></summary><ul class="credential-list">
+      <li><div><strong>Linux Essentials</strong><span>Cisco Networking Academy</span></div><a href="https://mega.nz/file/WiAwBKhD#ErqmWi9aRWb3bzPVKDWDo65ExEue0dw8zb4kbhnW5KM" aria-label="Certificate: Linux Essentials"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      <li><div><strong>Certificado de soporte de TI de Google</strong><span>Google Career Certificates and Coursera</span></div><a href="https://www.credly.com/badges/51e1561d-8468-46df-bcaf-53ed2b35ef13/public_url" aria-label="Certificate: Certificado de soporte de TI de Google"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      <li><div><strong>Linux and Private Cloud Administration on IBM Power Systems Specialization</strong><span>IBM Skills Network and Coursera</span></div><a href="https://www.credly.com/badges/56550d36-858f-4499-83c4-37994151c50d/public_url" aria-label="Certificate: Linux and Private Cloud Administration on IBM Power Systems Specialization"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      <li><div><strong>Private Cloud Management on IBM Power Systems</strong><span>IBM Skills Network and Coursera</span></div><a href="https://coursera.org/share/1fad797bea91aa5dc1f2c71ed5d893ce" aria-label="Certificate: Private Cloud Management on IBM Power Systems"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      <li><div><strong>Google Cloud Fundamentals: Core Infrastructure</strong><span>Google Cloud and Coursera</span></div><a href="https://coursera.org/share/f4ae2c6aa75739a2cdfb69f1497808f3" aria-label="Certificate: Google Cloud Fundamentals: Core Infrastructure"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+      <li><div><strong>GCSA: GNU Certified System Administrator</strong><span>Academia Codigo Libre</span></div><a href="https://mega.nz/file/vm5EXDDR#WkKgNJuck4LT8RkxnLd-IjC1_4Bwt2T8OUwL31t2hjM" aria-label="Certificate: GCSA: GNU Certified System Administrator"><span data-i18n="cert-verify">Credential</span> <span class="icon-arrow" aria-hidden="true"></span></a></li>
+    </ul>
+      <a class="text-link" href="https://mega.nz/folder/SqIxgI4B#Fj3HjSYfvvZKahTyoMxoJQ"><span data-i18n="cert-all-link">Certificate collection</span> <span class="icon-arrow" aria-hidden="true"></span></a>
+    </details>
+<!-- FORMACIÓN. Duplica un li de este bloque para añadir otro estudio. -->
+    <details id="education"><summary><span data-i18n="education-heading">Education</span></summary><ul class="credential-list">
+      <li><div><strong><span data-i18n="edu-itsc-title">Higher Technician in Computer Support</span></strong><span>Instituto Técnico Superior Comunitario (ITSC) · <span data-i18n="edu-itsc-date">2021 – 2026</span></span></div></li>
+      <li><div><strong><span data-i18n="edu-itla-title">Diploma in Business Intelligence with Power BI</span></strong><span>Instituto Tecnológico de las Américas (ITLA)</span></div></li>
+      <li><div><strong><span data-i18n="edu-school-title">High School Diploma</span></strong><span>Politécnico Juan de los Santos · 2017–2020</span></div></li>
+    </ul></details>
+  </section>
+</section>
+</div>
+<!-- CONTACTO. El correo y LinkedIn se cambian en href. El párrafo y los textos de los botones se editan en language.js. -->
+<section class="contact" id="contact" tabindex="-1">
+  <div class="section shell">
+    <h2 data-i18n="contact-heading">Get in touch</h2>
+    <p data-i18n="contact-copy">I’m open to roles in IT infrastructure, systems administration and DevOps, as well as collaborations on technical projects.</p>
+    <div class="contact-actions">
+      <a class="button primary" href="mailto:Antoniojoselorenzo_@hotmail.com"><span data-i18n="contact-email-cta">Email me</span></a>
+      <a class="button secondary" href="https://www.linkedin.com/in/antoniojoselorenzo/"><span class="social-icon social-icon--linkedin" aria-hidden="true"></span><span data-i18n="contact-linkedin">Connect with me on LinkedIn</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<!-- Pie de página compartido. Repite los cambios de redes o ubicación en las demás páginas. -->
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div><a class="wordmark" href="./">Antonio Jose Lorenzo</a><p><span data-i18n="hero-location">Santo Domingo, Dominican Republic</span></p></div>
+    <div class="footer-links"><a href="https://github.com/Antonio-Jose-Lorenzo"><span class="social-icon social-icon--github" aria-hidden="true"></span>GitHub</a><a href="https://www.linkedin.com/in/antoniojoselorenzo/"><span class="social-icon social-icon--linkedin" aria-hidden="true"></span>LinkedIn</a></div>
+  </div>
+</footer>
 </body>
 </html>

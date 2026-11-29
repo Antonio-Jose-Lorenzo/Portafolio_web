@@ -1,11 +1,35 @@
 [
-
   {
-    "name":"Active-Directory-Bulk-User-Creator",
-    "desc":"Automated Active Directory user provisioning using PowerShell script.",
-    "image":"https://raw.githubusercontent.com/Antonio-Jose-Lorenzo/Active-Directory-Bulk-User-Creator/main/docs/UO_SELECT.png",
-    "category":"powershell",
-    "links":{ "code": "https://github.com/Antonio-Jose-Lorenzo/Active-Directory-Bulk-User-Creator" }
-
+    "name": "Linux Lab · RHCSA Practice",
+    "name_es": "Linux Lab · Práctica RHCSA",
+    "desc": "Practice system administration on two Rocky Linux 10 virtual machines with 40 guided labs and a timed 32-task mock exam.",
+    "desc_es": "Practica administración de sistemas en dos máquinas virtuales con Rocky Linux 10, 40 laboratorios guiados y un simulacro cronometrado de 32 tareas.",
+    "image": "rhcsa.webp",
+    "category": "Linux",
+    "tags": [
+      "Rocky Linux 10",
+      "Vagrant",
+      "Python"
+    ],
+    "links": {
+      "view": "https://rhcsa-practice-and-learning-linux.vercel.app/",
+      "code": "https://github.com/Antonio-Jose-Lorenzo/rhcsa-practice-and-learning-linux"
+    }
+  },
+  {
+    "name": "Active Directory Bulk User Creator",
+    "name_es": "Creación masiva de usuarios en Active Directory",
+    "desc": "Provision users from a CSV with PowerShell. Choose the organizational unit and review the summary of created, skipped and failed records.",
+    "desc_es": "Crea usuarios desde un CSV con PowerShell. Selecciona la unidad organizativa y revisa el resumen de registros creados, omitidos y con errores.",
+    "image": "ad.webp",
+    "category": "PowerShell",
+    "tags": [
+      "PowerShell",
+      "Active Directory",
+      "CSV"
+    ],
+    "links": {
+      "code": "https://github.com/Antonio-Jose-Lorenzo/Active-Directory-Bulk-User-Creator"
+    }
   }
 ]
