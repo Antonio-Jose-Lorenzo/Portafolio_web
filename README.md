@@ -4,9 +4,9 @@ Este es mi portafolio personal. Aquí comparto un poco sobre mí, mi experiencia
 
 ## Así se ve
 
-![Página de inicio del portafolio](assets/images/readme/inicio.png)
+![Página de inicio del portafolio](images/inicio1.png)
 
-![Sección de habilidades del portafolio](assets/images/inicio.png)
+![Sección de habilidades del portafolio](images/habilidades1.png)
 
 ## Idiomas
 
